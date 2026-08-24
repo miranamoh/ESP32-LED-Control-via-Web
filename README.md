@@ -103,8 +103,8 @@ For a real-world deployment, consider adding:
 
 ## Screenshots to Include
 
-1. **Arduino IDE** <img width="942" height="906" alt="Screenshot 2026-08-23 204152" src="https://github.com/user-attachments/assets/cc54d51e-2ad9-46b3-8658-3e85853b47f6" />
+1. **Arduino IDE** <img width="942" height="906" alt="Screenshot " src="https://github.com/user-attachments/assets/cc54d51e-2ad9-46b3-8658-3e85853b47f6" />
 
-2.  **Web control page** — <img width="999" height="436" alt="Screenshot 2026-08-23 204048" src="https://github.com/user-attachments/assets/75cc85ba-e4a3-456d-ae21-88592d157e3e" />
+2.  **Web control page** — <img width="999" height="436" alt="Screenshot " src="https://github.com/user-attachments/assets/75cc85ba-e4a3-456d-ae21-88592d157e3e" />
 
-3. **status.txt in browser** <img width="943" height="958" alt="Screenshot 2026-08-23 203816" src="https://github.com/user-attachments/assets/cd99bb6c-5f4f-4b38-b891-9768ea25394d" />
+3. **status.txt in browser** <img width="943" height="958" alt="Screenshot" src="https://github.com/user-attachments/assets/cd99bb6c-5f4f-4b38-b891-9768ea25394d" />
